@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-24)
+## Unreleased (2026-12-12)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`1eea307`](https://github.com/stdlib-js/stdlib/commit/1eea30733fdc99c0b0ebbf8d6e908a18084657b6) - **refactor:** use `constants/float64/nan` in `stats/base/dists/uniform/median` [(#17378)](https://github.com/stdlib-js/stdlib/pull/17378) _(by Ippili Chinmayi)_
 -   [`2b7b08f`](https://github.com/stdlib-js/stdlib/commit/2b7b08f54bf6dd3924844e525e3ebe19a75e4a4a) - **test:** migrate `stats/base/dists/uniform/median` to ULP-based assertions [(#15418)](https://github.com/stdlib-js/stdlib/pull/15418) _(by Athan Reines)_
 -   [`ca49ceb`](https://github.com/stdlib-js/stdlib/commit/ca49ceb1e17979e0ecb77bc50dedd14b7515b46f) - **refactor:** rename internal variable [(#13167)](https://github.com/stdlib-js/stdlib/pull/13167) _(by Philipp Burckhardt)_
 -   [`f38e8a7`](https://github.com/stdlib-js/stdlib/commit/f38e8a7b433e0e9888eb57c83f4374073089ad85) - **docs:** clean-up parameters in Julia fixtures scripts _(by Philipp Burckhardt)_
@@ -26,9 +27,10 @@
 
 ### Contributors
 
-A total of 2 people contributed to this release. Thank you to the following contributors:
+A total of 3 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
+-   Ippili Chinmayi
 -   Philipp Burckhardt
 
 </section>
